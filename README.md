@@ -1,137 +1,120 @@
-<!-- ======================================================
-  VITOR LATORRACA • GITHUB PROFILE
-  Full-Stack Developer | React & TypeScript
-  Brazil → Canada | Graduated 2025
-====================================================== -->
-
+<!-- HEADER COM ANIMAÇÃO WAVING E NEON SLANT -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,12,24&height=250&section=header&text=Vitor%20Latorraca&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20React%20%2B%20TypeScript%20%7C%20Crafting%20Real%20Products&descAlignY=58&descSize=20&descColor=a5f3fc" width="100%" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:020617&height=210&section=header&text=Vitor%20Latorraca&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20•%20React%20%2B%20TypeScript%20•%20Graduated%202025&descAlignY=62&descSize=17" />
-
-<br/>
-
-<p>
+  <!-- BADGES TIPO PILL COM GLOW DE AÇÃO -->
   <a href="mailto:vitorlatorraca5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vitorlatorraca5%40gmail.com-020617?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://portfolio-final-beryl.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live-020617?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/SEU_LINKEDIN_AQUI/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-020617?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Location-Ontario%2C%20Canada-020617?style=flat&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Status-Graduated%202025-020617?style=flat&logo=graduation-cap&logoColor=white"/>
-</p>
+  <br/><br/>
+
+  <!-- TYPING EFFECT BIOGRAPHY -->
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=40&lines=Building+production-ready+web+apps.;Figma+%E2%86%92+Pixel+Perfect+Implementation.;Driven+by+clean+architecture+%26+real+impact.;Brazil+%F0%9F%87%A7%F0%9F%87%B7+%E2%86%92+Canada+%F0%9F%87%A8%F0%9F%87%A6" alt="Typing SVG" />
+  </a>
+</div>
 
 <br/>
 
-<h3>Full-Stack Developer focused on building real products — not demos.</h3>
+<!-- ABOUT ME SECTION -->
+### ⚡ About Me
 
-<p align="center" style="max-width: 900px;">
-Brazilian developer based in Canada 🇨🇦. Graduated in <b>Computer Programming (2025)</b>.
-I specialize in <b>React + TypeScript</b>, with strong attention to architecture, UI quality and production-level patterns.
-I design, build and iterate like software is meant to ship.
+> **"I don't write code for demo sandboxes — I build software meant to ship, scale, and solve real problems."**
+
+Developer brasileiro morando no Canadá 🇨🇦, formado em **Computer Programming (2025)**. Especialista no ecossistema **React + TypeScript**, focado em entregar código limpo, arquitetura escalável e interfaces de alta performance que parecem produtos consolidados no mercado.
+
+---
+
+### 🛠️ Tech Vault & Toolkit
+
+<p align="center">
+  <b>Frontend Mechanics</b><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,vite,html,css&perline=8" />
+  </a>
 </p>
 
-</div>
-
----
-
-## 🧠 Professional Focus
-
-- Building **scalable front-end architectures** with React & TypeScript  
-- Designing **clean, premium interfaces** (Figma → implementation fidelity)
-- Structuring APIs, data flow and state with real-world constraints
-- Writing code that prioritizes **clarity, maintainability and growth**
-- Treating side projects as **products**, not exercises
-
----
-
-## 🧰 Core Stack
-
-<div align="center">
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite" />
-
-### Backend & Data
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma" />
-
-### Tooling
-<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman" />
-
-</div>
-
----
-
-## 🚀 Featured Project
-
-### ⚽ **Futtwitter**
-A football-focused social platform concept inspired by real community behavior.
-
-**What makes this project different:**
-- Product-first mindset (UX before features)
-- Modular, scalable front-end architecture
-- Strong separation of concerns
-- Designed as a real platform, not a toy app
-
-**Tech highlights:**
-- React + TypeScript
-- Component-driven UI
-- API integration & async state patterns
-- Responsive, performance-oriented layout
-- Clean codebase designed to scale
-
-> This project represents how I think, design and build software.
-
----
-
-## 🧪 Testing & Quality
-
-- Jest
-- React Testing Library
-- Focus on predictable behavior and confidence when shipping changes
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vitorlatorraca&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&ring_color=ffffff"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorlatorraca&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=ffffff"/>
-
-<br/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=vitorlatorraca&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&dates=ffffff"/>
-
-</div>
-
----
-
-## 🤝 Contact
-
-<div align="center">
-  <a href="mailto:vitorlatorraca5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=white"/>
+<p align="center">
+  <b>Backend, DB & Cloud</b><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma,supabase,vercel" />
   </a>
-  <a href="https://portfolio-final-beryl.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=white"/>
+</p>
+
+<p align="center">
+  <b>Tooling, Testing & Design</b><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,jest,figma,postman" />
   </a>
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN_AQUI/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+</p>
+
+---
+
+### 🚀 Highlight Project: Futtwitter
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%">
+        <h3 align="center">⚽ Futtwitter</h3>
+        <p>Plataforma social focada em fãs de futebol, construída para replicar o comportamento real da comunidade sem o ruído do algoritmo tradicional.</p>
+        <ul>
+          <li><b>Product-First Mindset:</b> UX desenhada para alta retenção e facilidade de navegação.</li>
+          <li><b>Arquitetura Frontend:</b> Componentização modular com React + TypeScript e tipagem estrita.</li>
+          <li><b>State & Data:</b> Gerenciamento assíncrono de estado e integração performática com APIs.</li>
+        </ul>
+        <p align="center">
+          <a href="https://futtwitter.vercel.app/"><b>👉 Live Demo</b></a> • 
+          <a href="#"><b>📂 Source Code</b></a>
+        </p>
+      </td>
+      <td width="50%">
+        <img src="https://github-readme-tech-stack.vercel.app/api/cards/tech-stack-card?title=Futtwitter%20Stack&line1=react,JS,007ACC&line2=typescript,JS,3178C6&line3=tailwind,CSS,38BDF8&line4=vercel,Cloud,000000" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
+### 🧪 Quality Assurance & Engineering Standards
+
+* **Testing Routine:** Suíte de testes automatizados com Jest e React Testing Library para prevencão de regressões.
+* **UI Fidelity:** Implementação fiel (Pixel-Perfect) direto do Figma para código.
+* **Clean Code Practices:** Separação rígida de responsabilidades, arquitetura previsível e fácil manutenção.
+
+---
+
+### 📊 Github Engine Analytics
+
 <div align="center">
-  <sub>Built with consistency, discipline and long-term vision.</sub>
+
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vitorlatorraca&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&bg_color=0f172a" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorlatorraca&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0f172a" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vitorlatorraca&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:020617&height=120&section=footer" />
+---
+
+<!-- FOOTER -->
+<div align="center">
+  <p>💡 Open for collaborations and software engineering opportunities in Canada & Remote.</p>
+  
+  <a href="https://www.linkedin.com/in/SEU_LINKEDIN_AQUI/">
+    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=000000" />
+  </a>
+
+  <br/><br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,12,24&height=100&section=footer" />
+</div>
